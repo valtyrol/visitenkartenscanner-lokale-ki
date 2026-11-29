@@ -1,6 +1,6 @@
 # Visitenkartenscanner mit lokaler KI für iPhone
 
-Ein Kurzbefehl für Apple Kurzbefehle: Visitenkarte fotografieren, Felder automatisch erkennen, Kontakt als vCard anlegen. Texterkennung und KI-Auswertung laufen **auf dem iPhone**. Die Kartendaten gehen dafür an keinen Cloud-Dienst. Einzige Ausnahme ist die LinkedIn-Suche: Dabei gehen Name und Firma an LinkedIn (Details unter [Datenfluss](#datenfluss)).
+Ein Kurzbefehl für Apple Kurzbefehle: Visitenkarte fotografieren, Felder automatisch erkennen, Kontakt als vCard anlegen. Texterkennung und KI-Auswertung laufen **auf dem iPhone**, geprüft im Flugmodus (siehe [Selbst prüfen](#selbst-prüfen-läuft-die-ki-wirklich-lokal)). Die Kartendaten gehen dafür an keinen Cloud-Dienst. Einzige Ausnahme ist die LinkedIn-Suche: Dabei gehen Name und Firma an LinkedIn (Details unter [Datenfluss](#datenfluss)).
 
 ![Visitenkarte wird zum Kontakt: Illustration mit erfundenen Daten](screenshots/vorschau.png)
 
@@ -15,6 +15,7 @@ Ein Kurzbefehl für Apple Kurzbefehle: Visitenkarte fotografieren, Felder automa
 5. LinkedIn-Suche nach Name und Firma öffnet sich. Profil-URL kopieren, zurück zum Kurzbefehl, URL bestätigen.
 6. Eine vCard entsteht, mit dem Scan-Datum als Notiz.
 7. Vorschau: Du prüfst die Daten und legst den Kontakt selbst an.
+8. Danach den Kurzbefehl mit der Stopp-Taste beenden (siehe [Bekannte Grenzen](#bekannte-grenzen)).
 
 Die Regeln für die Feldzuordnung (Titel weglassen, Mobilnummern erkennen, Ländervorwahl ergänzen usw.) stehen im Prompt: [docs/prompt.md](docs/prompt.md).
 
@@ -32,6 +33,17 @@ Der LinkedIn-Schritt ist der einzige, bei dem Daten das Gerät verlassen. Wer da
 
 Hinweis: Visitenkarten enthalten personenbezogene Daten. Für den Umgang mit gescannten Kontakten gelten die üblichen Datenschutzregeln, wie bei jeder anderen Kontaktverwaltung.
 
+## Selbst prüfen: Läuft die KI wirklich lokal?
+
+Geprüft am 29.11.2026 auf einem iPhone 17 mit iOS 26: Im Flugmodus erkennt der Kurzbefehl den Text und ordnet alle Felder zu. Nur die LinkedIn-Suche braucht eine Verbindung.
+
+So prüfst du es bei Bedarf selbst:
+
+1. Flugmodus einschalten, WLAN und Mobilfunk aus.
+2. Kurzbefehl starten und eine Visitenkarte fotografieren.
+3. Beim LinkedIn-Schritt zurück zum Kurzbefehl wechseln, das Feld leeren und bestätigen. Die Suche lädt ohne Netz nicht.
+4. In der Vorschau stehen Name, Firma, Nummern und Adresse in den richtigen Feldern. Die Verarbeitung lief damit auf dem iPhone.
+
 ## Voraussetzungen
 
 * iPhone mit **Apple Intelligence** (nach aktuellem Stand ab iPhone 15 Pro)
@@ -39,7 +51,7 @@ Hinweis: Visitenkarten enthalten personenbezogene Daten. Für den Umgang mit ges
 * Apple Intelligence aktiviert, Sprache Deutsch eingestellt
 * Zugriff auf Kamera und Kontakte für Kurzbefehle
 
-Getestet auf: iPhone 17. Rückmeldungen zu anderen Geräten sind willkommen.
+Getestet auf: iPhone 17 mit iOS 26. Rückmeldungen zu anderen Geräten sind willkommen.
 
 ## Installation
 
@@ -59,6 +71,7 @@ Tipp: Den Kurzbefehl auf den Home-Bildschirm legen oder der Aktionstaste zuweise
 * Das KI-Modell kann Felder falsch zuordnen. Deshalb immer die Vorschau prüfen.
 * Wird beim LinkedIn-Schritt nichts kopiert, schlägt das Feld den bisherigen Inhalt der Zwischenablage vor. Vor dem Bestätigen prüfen oder leeren.
 * Ein Semikolon auf der Karte kann die vCard-Felder verschieben (selten).
+* Unter iOS 26 endet der Kurzbefehl nach dem Speichern des Kontakts nicht von selbst. In der App Kurzbefehle die Stopp-Taste tippen. Der Kontakt ist dann schon gespeichert, es geht nichts verloren.
 
 ## Aufbau des Repos
 
