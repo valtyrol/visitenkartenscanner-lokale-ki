@@ -4,7 +4,9 @@
 
 * README: Abschnitt „Selbst prüfen“ mit dem Flugmodus-Test vom 29.11.2026
 * README: Hinweis auf die Stopp-Taste nach dem Speichern (iOS 26)
-* Kurzbefehl unverändert, Version 1.0.0
+* README: Start per „Hey Siri, Visitenkartenscanner“
+* README: iCloud-Link neu, Stand des Kurzbefehls vom 29.11.2026
+* Die signierte Datei `Visitenkartenscanner.shortcut` bleibt Version 1.0.0 vom 22.11.2026
 
 ## 1.0.0 · 2026-11-22
 

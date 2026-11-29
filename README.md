@@ -57,12 +57,12 @@ Getestet auf: iPhone 17 mit iOS 26. Rückmeldungen zu anderen Geräten sind will
 
 **Variante A: iCloud-Link (empfohlen)**
 Auf dem iPhone öffnen und „Kurzbefehl hinzufügen“ tippen:
-https://www.icloud.com/shortcuts/261aa35f59e4454e9436df126c4b71d4
+https://www.icloud.com/shortcuts/f5ec83f7d6ee49618266925902c128fc
 
 **Variante B: Datei**
 [`Visitenkartenscanner.shortcut`](Visitenkartenscanner.shortcut) auf das iPhone laden und öffnen. Die Datei ist von Apple signiert. Die Signatur gilt bis Dezember 2027. Danach kommt hier eine neu signierte Version.
 
-Tipp: Den Kurzbefehl auf den Home-Bildschirm legen oder der Aktionstaste zuweisen.
+Tipp: Den Kurzbefehl auf den Home-Bildschirm legen oder der Aktionstaste zuweisen. Am schnellsten geht es per Sprache: „Hey Siri, Visitenkartenscanner“ startet den Kurzbefehl direkt mit der Kamera. Siri bekommt dabei nur den Befehl, die Kartendaten verarbeitet weiter das Modell auf dem Gerät.
 
 ## Bekannte Grenzen
 
