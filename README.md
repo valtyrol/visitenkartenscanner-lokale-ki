@@ -44,6 +44,24 @@ So prüfst du es bei Bedarf selbst:
 3. Beim LinkedIn-Schritt zurück zum Kurzbefehl wechseln, das Feld leeren und bestätigen. Die Suche lädt ohne Netz nicht.
 4. In der Vorschau stehen Name, Firma, Nummern und Adresse in den richtigen Feldern. Die Verarbeitung lief damit auf dem iPhone.
 
+## So übernehmen Sie das LinkedIn-Profil
+
+Der Schritt ist optional. Er ist der einzige, bei dem Daten das iPhone verlassen (siehe [Datenfluss](#datenfluss)). Der Kurzbefehl öffnet die LinkedIn-Suche mit Vorname, Nachname und Firma.
+
+1. Den passenden Treffer antippen.
+2. Im Profil auf „…“ tippen, dann auf „Teilen“.
+3. „Kopieren“ wählen. Über den App-Umschalter zurück zum Kurzbefehl wechseln. Die Profil-URL steht schon im Feld, bestätigen.
+
+<p>
+<img src="screenshots/linkedin-1-treffer.png" width="32%" alt="Schritt 1: Treffer in der LinkedIn-Suche antippen">
+<img src="screenshots/linkedin-2-teilen.png" width="32%" alt="Schritt 2: im Profil auf die drei Punkte und dann auf Teilen tippen">
+<img src="screenshots/linkedin-3-kopieren.png" width="32%" alt="Schritt 3: Kopieren wählen">
+</p>
+
+*Screenshots vom iPhone, persönliche Angaben unkenntlich gemacht.*
+
+Tipp: Der kopierte Link endet oft mit Tracking-Angaben (`?utm_source=…`). Wer sie nicht im Kontakt haben will, löscht im Feld alles ab dem Fragezeichen. Wer kein Profil übernehmen will, lässt das Feld leer.
+
 ## Voraussetzungen
 
 * iPhone mit **Apple Intelligence** (nach aktuellem Stand ab iPhone 15 Pro)
