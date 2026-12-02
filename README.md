@@ -104,4 +104,4 @@ CHANGELOG.md                    Versionen
 
 MIT, siehe [LICENSE](LICENSE).
 
-Erstellt von itzekindofmagic.com
+Entwickelt von Fritz Fahringer · bereitgestellt von [VALTYROL](https://www.valtyrol.com)
